@@ -1,0 +1,34 @@
+[
+  {
+    "file": "01-overview-desktop.png",
+    "path": "#/",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "02-economy-charts.png",
+    "path": "#/economy",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "03-regions-table.png",
+    "path": "#/regions",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "04-mobile.png",
+    "path": "#/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    }
+  }
+]
