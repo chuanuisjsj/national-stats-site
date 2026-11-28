@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>China in Numbers — National Statistics of China</title>
+<meta name="description" content="China in Numbers: population, GDP, prices, employment and provincial statistics for China, from the National Bureau of Statistics of China.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">中</span>
+      <span class="brand-text">
+        <strong>China in Numbers</strong>
+        <small>National Statistics of China · 中国国家统计</small>
+      </span>
+    </a>
+    <div class="topbar-side">
+      <label class="year-picker">Year
+        <select id="yearSelect" aria-label="Statistics year"></select>
+      </label>
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="globalSearch" type="search" placeholder="Search indicators, e.g. GDP, CPI, births…" aria-label="Search indicators">
+      </label>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="overview">Overview</a>
+    <a href="#/economy" data-nav="economy">Economy</a>
+    <a href="#/population" data-nav="population">Population</a>
+    <a href="#/prices" data-nav="prices">Prices</a>
+    <a href="#/regions" data-nav="regions">Regions</a>
+    <a href="#/data" data-nav="data">Data Table</a>
+  </nav>
+</header>
+
+<main id="view" class="view"></main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p><strong>China in Numbers</strong> — an independent statistics explorer. Figures are drawn from the
+    <strong>National Bureau of Statistics of China</strong> (China Statistical Yearbook and annual statistical
+    communiqués, 2015–2024). Values are shown in the units stated on each card and table; provincial figures
+    are for the year selected above. This site is not affiliated with the National Bureau of Statistics.</p>
+    <p class="footer-note">All data is stored in the site itself — it works fully offline, with no network requests.
+    Last updated: 2024 annual data.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
